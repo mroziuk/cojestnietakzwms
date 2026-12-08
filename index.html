@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Co jest nie tak z WMS? Nic.</title>
+<meta name="description" content="Nic. Zastanów się nad swoim zachowaniem.">
+<meta property="og:title" content="Co jest nie tak z WMS?">
+<meta property="og:description" content="Nic. Zastanów się nad swoim zachowaniem.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0e0e0e">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤷</text></svg>">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    background:#0e0e0e;color:#f2f2f2;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;padding:2rem;overflow:hidden;
+  }
+  .q{
+    font-size:clamp(.9rem,2.2vw,1.15rem);letter-spacing:.2em;text-transform:uppercase;
+    color:#777;margin-bottom:1rem;opacity:0;animation:in .8s ease .2s forwards;
+  }
+  h1{
+    font-size:clamp(9rem,38vw,30rem);font-weight:900;line-height:.85;letter-spacing:-.06em;
+    opacity:0;animation:drop 1s cubic-bezier(.2,1.4,.4,1) .6s forwards;
+  }
+  .sub{
+    margin-top:2rem;max-width:34rem;font-size:clamp(1.05rem,2.6vw,1.4rem);line-height:1.5;color:#cfcfcf;
+    opacity:0;animation:in .8s ease 1.8s forwards;
+  }
+  .sub strong{color:#fff}
+  .ticket{
+    margin-top:2.5rem;font-family:ui-monospace,"Cascadia Code",Consolas,monospace;
+    font-size:.85rem;color:#666;border:1px dashed #333;padding:.6rem 1rem;border-radius:6px;
+    opacity:0;animation:in .8s ease 3s forwards;
+  }
+  .ticket b{color:#4ade80;font-weight:600}
+  @keyframes in{to{opacity:1}}
+  @keyframes drop{from{opacity:0;transform:translateY(-40px) scale(1.1)}to{opacity:1;transform:none}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
+</style>
+</head>
+<body>
+  <p class="q">Co jest nie tak z WMS?</p>
+  <h1>nic</h1>
+  <p class="sub">
+    System działa. Konfiguracja działa. Integracja działa.<br>
+    <strong>Zastanów się nad swoim zachowaniem.</strong>
+  </p>
+  <p class="ticket">Status zgłoszenia: <b>zamknięte</b> · Przyczyna: PEBKAC</p>
+</body>
+</html>
